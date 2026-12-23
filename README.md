@@ -37,7 +37,7 @@
 <div align="center"> <img src="https://github.com/Dark-Vinaal/I-m-Batman/blob/main/assets/goldline.svg"> </div>
 <br><br>
 
-> [!IMPORTANT]
+> [!WARNING]
 >
 > 🦇 **PROJECT BATMAN**
 >
